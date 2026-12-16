@@ -1688,7 +1688,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 470
+          "price": 490
         }
       ],
       "categoryId": "quick-order",
@@ -2014,7 +2014,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 360
+          "price": 370
         }
       ],
       "categoryId": "quick-order",
@@ -2054,7 +2054,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 380
+          "price": 365
         }
       ],
       "categoryId": "quick-order",
@@ -2134,7 +2134,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 360
+          "price": 370
         }
       ],
       "categoryId": "quick-order",
@@ -2149,7 +2149,7 @@
       "brand": "JUST CRAVE",
       "name": "Just Crave French Fries 6mm",
       "unit": "6mm",
-      "available": true,
+      "available": false,
       "image": "images/products/just-crave-french-fries-6mm.jpg",
       "slabs": [
         {
@@ -2169,7 +2169,7 @@
       "brand": "Just Crave",
       "name": "Just Crave French Fries 9mm",
       "unit": "9mm",
-      "available": true,
+      "available": false,
       "image": "images/products/just-crave-french-fries-9mm.jpg",
       "slabs": [
         {
@@ -2214,7 +2214,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 240
+          "price": 230
         }
       ],
       "categoryId": "quick-order",
@@ -2309,7 +2309,7 @@
       "brand": "MOMO FRESH",
       "name": "Veg Momo 25 pcs",
       "unit": "25 pcs",
-      "available": false,
+      "available": true,
       "image": "images/products/veg-momo-25-pcs.jpg",
       "slabs": [
         {
@@ -2349,7 +2349,7 @@
       "brand": "MOMO FRESH",
       "name": "Chicken Momo 25 pcs",
       "unit": "25 pcs",
-      "available": false,
+      "available": true,
       "image": "images/products/chicken-momo-25-pcs.jpg",
       "slabs": [
         {
@@ -2450,7 +2450,7 @@
       "brand": "Derista",
       "name": "Derista Mozarella Blend Cheese 1 kg",
       "unit": "1 kg",
-      "available": true,
+      "available": false,
       "image": "images/products/derista-mozarella-blend-cheese-1-kg.jpg",
       "slabs": [
         {
@@ -2470,7 +2470,7 @@
       "brand": "Derista",
       "name": "Derista Mozarella Cheese 1 kg",
       "unit": "1 kg",
-      "available": true,
+      "available": false,
       "image": "images/products/derista-mozarella-cheese-1-kg.jpg",
       "slabs": [
         {
@@ -2490,7 +2490,7 @@
       "brand": "Derista",
       "name": "Derista White Dairy Cheese Slice 780gm",
       "unit": "780gm",
-      "available": true,
+      "available": false,
       "image": "images/products/derista-processed-cheese-slice-white-780-gm.jpg",
       "slabs": [
         {
@@ -2510,7 +2510,7 @@
       "brand": "Derista",
       "name": "Derista Mozzarella Pizza Topping 1kg",
       "unit": "1kg",
-      "available": true,
+      "available": false,
       "image": "images/products/derista-mozzarella-pizza-topping-1kg.jpg",
       "slabs": [
         {
@@ -2575,7 +2575,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 170
+          "price": 160
         }
       ],
       "categoryId": "quick-order",
@@ -2595,7 +2595,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 170
+          "price": 160
         }
       ],
       "categoryId": "quick-order",
@@ -3056,7 +3056,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 280
+          "price": 310
         }
       ],
       "categoryId": "quick-order",
@@ -3836,7 +3836,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 80
+          "price": 85
         }
       ],
       "categoryId": "quick-order",
@@ -5717,7 +5717,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 380
+          "price": 340
         }
       ],
       "categoryId": "quick-order",
@@ -5858,7 +5858,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 210
+          "price": 190
         }
       ],
       "categoryId": "quick-order",
@@ -11081,7 +11081,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 280
+          "price": 310
         }
       ],
       "categoryId": "seafood",
