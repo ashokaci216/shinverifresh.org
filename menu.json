@@ -799,7 +799,7 @@
       "brand": "Woldko",
       "name": "Woldko Pink Sushi Ginger 250 gm",
       "unit": "250 gm",
-      "available": true,
+      "available": false,
       "image": "images/products/woldko-pink-sushi-ginger-250-gm.jpg",
       "mrp": 350,
       "slabs": [
@@ -885,7 +885,7 @@
       "slabs": [
         {
           "minQty": 1,
-          "price": 350
+          "price": 320
         }
       ],
       "categoryId": "japanese-section",
@@ -920,7 +920,7 @@
       "brand": "Woldko",
       "name": "Woldko Sushi Rice Vinegar 500 ml",
       "unit": "500 ml",
-      "available": true,
+      "available": false,
       "image": "images/products/woldko-sushi-rice-vinegar-500-ml.jpg",
       "mrp": 350,
       "slabs": [
@@ -11096,7 +11096,7 @@
       "brand": "Kikkoman",
       "name": "Kikkoman Teriyaki Sauce 1 ltr",
       "unit": "1 ltr",
-      "available": true,
+      "available": false,
       "image": "images/products/kikkoman-teriyaki-sauce-1-ltr.jpg",
       "slabs": [
         {
